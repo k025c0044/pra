@@ -1,0 +1,19 @@
+@charset "utf-8";
+
+.ct-label {
+    font-size: 1rem;
+    fill: #fff;
+}
+
+.ct-series-a .ct-series-pie {
+    fill: #2d3374;
+}
+.ct-series-b .ct-series-pie {
+    fill: #3a7edf;
+}
+.ct-series-c .ct-series-pie {
+    fill: #9bcdf8;
+}
+.ct-series-d .ct-series-pie {
+    fill: #bbb;
+}
